@@ -1,0 +1,17 @@
+# Requirements for PFLD RKNN Conversion
+# For use with Python 3.6-3.8 on Linux
+
+# RKNN Toolkit (must be installed from Rockchip SDK, not available on PyPI)
+# rknn-toolkit2>=2.0.0
+
+# ONNX support
+onnx>=1.9.0
+onnxruntime>=1.8.0
+
+# Image processing
+opencv-python>=4.5.0
+numpy>=1.19.0
+Pillow>=8.0.0
+
+# Utilities
+argparse
